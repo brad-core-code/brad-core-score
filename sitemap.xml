@@ -1,8 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://bradcoreos.com/</loc></url>
-  <url><loc>https://bradcoreos.com/platform/</loc></url>
-  <url><loc>https://bradcoreos.com/testbeds/</loc></url>
-  <url><loc>https://bradcoreos.com/evidence/</loc></url>
-  <url><loc>https://bradcoreos.com/company/</loc></url>
+  <url><loc>https://bradcoreos.com/site/platform.html</loc></url>
+  <url><loc>https://bradcoreos.com/site/products.html</loc></url>
+  <url><loc>https://bradcoreos.com/site/testbeds.html</loc></url>
+  <url><loc>https://bradcoreos.com/site/verification-lab.html</loc></url>
+  <url><loc>https://bradcoreos.com/site/engineering-record.html</loc></url>
+  <url><loc>https://bradcoreos.com/site/about.html</loc></url>
+  <url><loc>https://bradcoreos.com/site/market.html</loc></url>
+  <url><loc>https://bradcoreos.com/site/contact.html</loc></url>
+  <url><loc>https://bradcoreos.com/hardware.html</loc></url>
+  <url><loc>https://bradcoreos.com/digital-twin.html</loc></url>
+  <url><loc>https://bradcoreos.com/site/commercial-ai.html</loc></url>
+  <url><loc>https://bradcoreos.com/site/defense-aerospace.html</loc></url>
+  <url><loc>https://bradcoreos.com/site/educational-sentry.html</loc></url>
+  <url><loc>https://bradcoreos.com/site/firelight-guardian.html</loc></url>
+  <url><loc>https://bradcoreos.com/site/gaming-transactions.html</loc></url>
+  <url><loc>https://bradcoreos.com/site/home-edition.html</loc></url>
+  <url><loc>https://bradcoreos.com/site/industrial-robotics.html</loc></url>
+  <url><loc>https://bradcoreos.com/site/smart-home-inspections.html</loc></url>
 </urlset>
