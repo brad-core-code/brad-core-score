@@ -11,3 +11,36 @@
 .blade-visual figcaption{display:flex;justify-content:space-between;gap:24px;align-items:center;padding:15px 20px;color:#c9cdd0;font:10px var(--mono);letter-spacing:.04em}
 .blade-visual figcaption span{color:#899197;text-align:right}
 @media(max-width:680px){.blade-visual figcaption{display:block;line-height:1.7}.blade-visual figcaption span{display:block;text-align:left;margin-top:5px}}
+
+/* CINEMATIC 3D LAYER — CSS only, no external runtime */
+.hero-art{perspective:1100px;transform-style:preserve-3d}
+.emblem{transform-style:preserve-3d;transform:rotateX(9deg) rotateY(-13deg);transition:transform .8s cubic-bezier(.2,.7,.2,1);box-shadow:0 35px 85px rgba(0,0,0,.42),0 0 90px rgba(198,161,91,.12),inset 0 0 55px rgba(198,161,91,.09)}
+.hero-art:hover .emblem{transform:rotateX(0deg) rotateY(0deg) translateZ(28px)}
+.emblem-halo{position:absolute;inset:-13%;border-radius:50%;border:1px solid rgba(225,194,126,.16);transform:translateZ(-65px) rotateX(68deg);box-shadow:0 0 45px rgba(198,161,91,.08)}
+.emblem-disc{position:absolute;inset:7%;border-radius:50%;background:radial-gradient(circle at 34% 25%,rgba(255,255,255,.17),transparent 24%),radial-gradient(circle at 50% 65%,#35302a 0%,#171a1d 58%,#090b0d 100%);border:1px solid rgba(225,194,126,.4);box-shadow:inset 0 8px 22px rgba(255,255,255,.08),inset 0 -22px 38px rgba(0,0,0,.75),0 18px 35px rgba(0,0,0,.55);transform:translateZ(-24px)}
+.emblem-face{position:absolute;inset:11%;display:grid;place-items:center;transform:translateZ(28px);filter:drop-shadow(0 18px 12px rgba(0,0,0,.55))}
+.emblem-face img{width:100%;height:100%;object-fit:contain;mix-blend-mode:screen;opacity:.95;filter:contrast(1.12) drop-shadow(0 0 18px rgba(225,194,126,.15))}
+.emblem .omega{transform:translateZ(48px);font-size:clamp(105px,14vw,170px);text-shadow:0 2px 0 #80663c,0 5px 0 #4a3b25,0 12px 24px rgba(0,0,0,.9),0 0 38px rgba(198,161,91,.35);opacity:.38;pointer-events:none}
+.emblem-glint{position:absolute;inset:0;border-radius:50%;background:linear-gradient(118deg,transparent 28%,rgba(255,255,255,.22) 40%,transparent 48%);transform:translateZ(55px);mix-blend-mode:screen;pointer-events:none}
+.orbit{transform-style:preserve-3d;box-shadow:0 0 28px rgba(198,161,91,.05)}
+.orbit-a{transform:rotateX(67deg) rotateY(-18deg)}
+.orbit-b{transform:rotateX(74deg) rotateY(22deg)}
+.core-map{perspective:1000px;transform-style:preserve-3d}
+.core-depth{position:absolute;left:50%;top:50%;border-radius:50%;pointer-events:none}
+.core-depth-back{width:310px;height:310px;transform:translate(-50%,-50%) translateZ(-75px) rotateX(68deg);border:2px solid rgba(198,161,91,.28);box-shadow:0 0 45px rgba(198,161,91,.08)}
+.core-depth-front{width:245px;height:245px;transform:translate(-50%,-50%) translateZ(35px) rotateX(68deg);border:1px solid rgba(225,194,126,.2)}
+.map-ring{transform:translateZ(-5px) rotateX(12deg);box-shadow:0 22px 35px rgba(0,0,0,.35),0 0 65px rgba(198,161,91,.07),inset 0 0 40px rgba(198,161,91,.04)}
+.map-center{transform:translateZ(55px);box-shadow:0 15px 28px rgba(0,0,0,.45),0 0 35px rgba(198,161,91,.15),inset 0 2px 8px rgba(255,255,255,.08)}
+.core-node{transform:translateZ(45px);box-shadow:0 12px 22px rgba(0,0,0,.42),inset 0 1px 0 rgba(255,255,255,.08)}
+.core-node:hover,.core-node.active{transform:translateZ(65px) translateY(-4px)}
+.living-card{perspective:900px;transform-style:preserve-3d;transition:transform .45s,box-shadow .45s;box-shadow:0 12px 24px rgba(0,0,0,.06)}
+.living-card:hover{transform:translateY(-8px) rotateX(2deg) rotateY(-2deg);box-shadow:0 25px 45px rgba(0,0,0,.16)}
+.card-image img{transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .8s}
+.living-card:hover .card-image img{transform:scale(1.07) translateZ(18px);filter:grayscale(.25)}
+.pilot-card{transform:perspective(900px) rotateY(-2deg) rotateX(1deg);transition:transform .45s,box-shadow .45s}
+.pilot-card:hover{transform:perspective(900px) rotateY(0) rotateX(0) translateY(-7px);box-shadow:0 28px 70px rgba(0,0,0,.32)}
+.blade-visual{perspective:1000px;transform-style:preserve-3d;box-shadow:0 25px 55px rgba(0,0,0,.28)}
+.blade-visual img{transition:transform .65s;transform:translateZ(0)}
+.blade-visual:hover img{transform:translateZ(18px) scale(1.012)}
+@media(max-width:850px){.emblem{transform:rotateX(5deg) rotateY(-6deg)}.core-map{perspective:850px}}
+@media(prefers-reduced-motion:reduce){.emblem,.living-card,.pilot-card,.card-image img,.blade-visual img{transition:none!important;transform:none!important}.hero-art:hover .emblem{transform:none}}
