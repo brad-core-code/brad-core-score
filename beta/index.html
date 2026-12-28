@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#08131d">
+  <meta name="description" content="Explore INVAXIOM: a constitutional human–AI operating environment built around independent authority, enforceable boundaries, and evidence. Request a controlled beta evaluation.">
+  <title>INVAXIOM | Enter the Beta</title>
+  <style>
+    :root{color-scheme:dark;--bg:#07121c;--panel:#0d1e2a;--panel2:#102635;--ink:#edf3f4;--muted:#a8bac2;--gold:#d7b77a;--cyan:#80dce8;--line:rgba(170,207,216,.18);--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 5%,rgba(35,112,133,.18),transparent 36rem),linear-gradient(180deg,#07121c,#091722 58%,#07121c);color:var(--ink);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:inherit}a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    .top{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:24px 0;border-bottom:1px solid var(--line)}.brand{font-size:1.1rem;font-weight:800;letter-spacing:.19em;text-decoration:none}.brand b{color:var(--gold);font-weight:500}.nav{display:flex;gap:24px;flex-wrap:wrap}.nav a{color:var(--muted);font-size:.88rem;text-decoration:none}.nav a:hover{color:var(--ink)}
+    .eyebrow{color:var(--gold);font-size:.72rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase}.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center;padding:88px 0 82px;min-height:610px}.hero h1{font-size:clamp(3.2rem,7vw,6.4rem);line-height:.98;letter-spacing:-.065em;margin:20px 0 24px;max-width:760px}.hero h1 em{color:var(--gold);font-style:normal}.lead{font-size:1.2rem;color:#c6d3d8;max-width:690px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border:1px solid rgba(215,183,122,.7);border-radius:3px;text-decoration:none;font-size:.82rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.btn.primary{background:linear-gradient(135deg,#e2c78e,#b99053);color:#101820;border-color:transparent}.btn.secondary{color:var(--ink)}.micro{color:#8499a3;font-size:.78rem;margin-top:17px}
+    .orb{aspect-ratio:1;max-width:450px;margin:auto;position:relative;display:grid;place-items:center}.orb:before,.orb:after{content:"";position:absolute;border:1px solid rgba(128,220,232,.35);border-radius:50%;inset:4%}.orb:after{inset:15%;border-style:dashed;animation:spin 50s linear infinite}.core{width:52%;aspect-ratio:1;display:grid;place-items:center;clip-path:polygon(50% 0,90% 22%,90% 78%,50% 100%,10% 78%,10% 22%);background:linear-gradient(145deg,#294958,#0c2635 55%,#b08b53);filter:drop-shadow(0 0 45px rgba(89,211,229,.2))}.core span{font-size:clamp(3rem,8vw,5.4rem);font-weight:200;color:#e5d2a7}.orbit{position:absolute;inset:8%;border:1px solid rgba(215,183,122,.45);border-radius:50%;transform:rotate(-24deg) scaleY(.55)}.orbit.two{inset:18%;transform:rotate(55deg) scaleY(.55);border-color:rgba(128,220,232,.42)}
+    section{padding:76px 0;border-top:1px solid var(--line)}h2{font-size:clamp(2rem,4vw,3.6rem);letter-spacing:-.045em;line-height:1.08;margin:13px 0 20px}h3{font-size:1.15rem;margin:0 0 10px}.intro{max-width:780px;color:var(--muted);font-size:1.08rem}
+    .category{background:linear-gradient(120deg,rgba(16,38,53,.95),rgba(9,25,37,.8));border:1px solid rgba(215,183,122,.34);padding:34px 38px;margin-top:30px;box-shadow:0 24px 70px rgba(0,0,0,.18)}.category p{font-size:1.12rem;line-height:1.8;color:#d6e0e2;margin:0}.category strong{color:#f1d69e}
+    .principles,.products,.evidence{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}.tile{background:linear-gradient(180deg,rgba(16,38,53,.85),rgba(9,25,37,.7));border:1px solid var(--line);padding:25px;min-height:190px}.num{color:var(--gold);font-size:.72rem;letter-spacing:.16em;font-weight:800}.tile p{color:var(--muted);margin:0}.tile h3{margin-top:12px}
+    .stack{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:30px}.core-item{border:1px solid var(--line);background:rgba(14,35,49,.8);padding:17px 12px;text-align:center}.core-item b{display:block;color:var(--gold);font-size:.95rem}.core-item span{display:block;color:var(--muted);font-size:.76rem;margin-top:6px}
+    .truth{border-left:2px solid var(--cyan);padding:3px 0 3px 22px;color:var(--muted);max-width:850px}.truth strong{color:var(--ink)}.cta{background:radial-gradient(ellipse at 80% 50%,rgba(42,115,130,.2),transparent 50%),#0b1b27}.cta-inner{display:flex;align-items:center;justify-content:space-between;gap:32px}.cta p{color:var(--muted);max-width:640px}
+    footer{padding:28px 0 40px;color:#81949d;font-size:.78rem;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.footnote{max-width:800px}
+    @keyframes spin{to{transform:rotate(336deg)}}@media(max-width:800px){.hero{grid-template-columns:1fr;padding:64px 0 55px;gap:20px}.orb{max-width:300px;grid-row:1}.hero-copy{grid-row:2}.principles,.products,.evidence{grid-template-columns:1fr}.stack{grid-template-columns:repeat(2,1fr)}.cta-inner{display:block}.top{align-items:flex-start;flex-direction:column}.nav{gap:14px}.category{padding:25px 22px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="wrap top">
+    <a class="brand" href="#top" aria-label="INVAXIOM home">INVA<span style="color:var(--gold)">X</span>IOM</a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#category">The category</a><a href="#architecture">Architecture</a><a href="#products">Beta products</a><a href="#evidence">Evidence</a><a href="#apply">Request access</a>
+    </nav>
+  </header>
+  <main id="top">
+    <div class="wrap hero">
+      <div class="hero-copy">
+        <div class="eyebrow">A new human–AI operating environment</div>
+        <h1>Intelligence proposes.<br><em>Architecture authorizes.</em></h1>
+        <p class="lead">Step inside an operating environment designed around a simple conviction: intelligence can recommend an action, but it should not grant itself the authority to take one.</p>
+        <div class="actions"><a class="btn primary" href="#apply">Request beta access</a><a class="btn secondary" href="#architecture">Explore the architecture</a></div>
+        <p class="micro">Controlled evaluation · Evidence-led claims · Founder-authorized releases</p>
+      </div>
+      <div class="orb" role="img" aria-label="Abstract geometric visualization representing the INVAXIOM architecture"><div class="orbit"></div><div class="orbit two"></div><div class="core"><span>Ω</span></div></div>
+    </div>
+    <section id="category">
+      <div class="wrap">
+        <div class="eyebrow">Category creator</div>
+        <h2>Not another chatbot.<br>Not another security dashboard.</h2>
+        <div class="category">
+          <p><strong>INVAXIOM is creating a new category: the constitutional human–AI operating environment.</strong> It brings intelligence, authority, enforcement, and verification into a deliberately separated system—so capable AI can help people without becoming the final judge of its own permissions. Rather than treating safety as a prompt, a policy document, or a feature bolted onto an application, INVAXIOM makes governed authority an architectural concern. The ambition is not simply to make AI more capable. It is to make capability answerable to human-defined boundaries, with decisions that can be inspected and evidence that can be challenged.</p>
+        </div>
+      </div>
+    </section>
+    <section id="architecture">
+      <div class="wrap">
+        <div class="eyebrow">The constitutional architecture</div>
+        <h2>Separate intelligence from authority.</h2>
+        <p class="intro">INVAXIOM's Penta-Core design assigns distinct responsibilities to five cooperating cores. The architecture is governed by the Constitution of Autonomy and the Emmy Axiom. This is an architectural description—not a claim that every proposed deployment has completed independent or physical validation.</p>
+        <div class="stack" aria-label="Five Penta-Core members">
+          <div class="core-item"><b>D-Core</b><span>Deterministic execution authority</span></div>
+          <div class="core-item"><b>M-Core</b><span>Evidence and cryptographic integrity</span></div>
+          <div class="core-item"><b>G-Core</b><span>Governance and watchdog</span></div>
+          <div class="core-item"><b>P-Core</b><span>Policy and permission boundary</span></div>
+          <div class="core-item"><b>Sheriff / Aegis</b><span>Supervisory interlock and veto</span></div>
+        </div>
+        <div class="principles">
+          <article class="tile"><span class="num">01 / PROPOSE</span><h3>Intelligence</h3><p>AI systems may reason, interpret context, and propose actions. A proposal is not an authorization.</p></article>
+          <article class="tile"><span class="num">02 / AUTHORIZE</span><h3>Constitutional authority</h3><p>Permission is evaluated against defined rules and protected boundaries before execution.</p></article>
+          <article class="tile"><span class="num">03 / VERIFY</span><h3>Evidence</h3><p>Decisions and test outcomes should be inspectable, attributable, and described within their actual scope.</p></article>
+        </div>
+      </div>
+    </section>
+    <section id="products">
+      <div class="wrap">
+        <div class="eyebrow">Beta evaluation tracks</div>
+        <h2>Start with the products being prepared for evaluation.</h2>
+        <p class="intro">The beta program is intended for controlled evaluation, feedback, and evidence gathering. Access, supported platforms, exact builds, and evaluation terms are confirmed individually before participation.</p>
+        <div class="products">
+          <article class="tile"><span class="num">PRODUCT 01</span><h3>INVAXIOM OS</h3><p>A civilian operating-system project built around the constitutional architecture. The v3.6.5-Commercial dossier records a software verification baseline; physical validation is not implied.</p></article>
+          <article class="tile"><span class="num">PRODUCT 02</span><h3>INVAXIOM Guardian</h3><p>A local protection product with Windows evaluation work. Guardian v1.4.2-Commercial is the current candidate baseline; Android is not included in that release evidence.</p></article>
+          <article class="tile"><span class="num">EXPERIENCE</span><h3>Meet the intelligence</h3><p>Explore the human–AI experience, including Merlin and Tess, as part of the broader INVAXIOM environment—not as a substitute for the underlying authority architecture.</p></article>
+        </div>
+      </div>
+    </section>
+    <section id="evidence">
+      <div class="wrap">
+        <div class="eyebrow">Evidence before promises</div>
+        <h2>Know what passed. Know what has not.</h2>
+        <p class="intro">We distinguish implemented capabilities, software test results, independent review, simulated demonstrations, and physical validation. They are not interchangeable.</p>
+        <div class="evidence">
+          <article class="tile"><span class="num">DOCUMENTED</span><h3>Software verification</h3><p>Release dossiers and test records describe specific builds, test scopes, and observed outcomes.</p></article>
+          <article class="tile"><span class="num">SEPARATE TRACK</span><h3>Physical validation</h3><p>Hardware-in-the-loop and physical system validation must be completed and evidenced independently. Untested work is not represented as passed.</p></article>
+          <article class="tile"><span class="num">CONTROLLED</span><h3>Beta release authority</h3><p>Evaluation does not equal public release. Build identity, terms, signing, and access are confirmed before any pilot begins.</p></article>
+        </div>
+        <p class="truth"><strong>Our standard:</strong> if a capability is planned, simulated, software-tested, independently verified, or physically validated, we say which one. We do not present concept artwork as a finished product or a software result as a certification.</p>
+      </div>
+    </section>
+    <section class="cta" id="apply">
+      <div class="wrap cta-inner">
+        <div><div class="eyebrow">Enter the evaluation</div><h2>Help test what comes next.</h2><p>Tell us what you want to evaluate, your intended environment, and the kind of feedback you can provide. We'll confirm whether there is a suitable build and evaluation path before access is offered.</p></div>
+        <a class="btn primary" href="/site/contact.html?subject=INVAXIOM%20Beta%20Evaluation">Request beta access</a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <div><strong style="color:var(--ink);letter-spacing:.14em">INVAXIOM</strong><br>Every signal finds a harbor. Every danger meets a shield.</div>
+    <div class="footnote">© 2026 Brad-Core / INVAXIOM. Product names and release references identify evaluation baselines, not an offer of unrestricted distribution. Availability and claims are subject to exact-build review and founder authorization.</div>
+  </footer>
+</body>
+</html>
