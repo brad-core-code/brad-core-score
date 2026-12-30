@@ -77,8 +77,8 @@
       answer: 'INVAXIOM Guardian is the AI firewall and local enforcement component inside the larger INVAXIOM ecosystem. The Windows 10/11 x64 private preview demonstrates local text review, redaction, and a blocked synthetic export on configured workflows. Binaries are currently unsigned, Android is excluded, and Guardian is not a system-wide antivirus.'
     },
     {
-      keys: ['pilot', 'price', 'commercial', 'buy', 'store', 'beta', 'access', 'license', 'contact', 'founder'],
-      answer: 'Current pathways include scoped offline verification pilots for INVAXIOM OS, the Guardian v1.4.2 Engineering Team Private Beta ($1,500 for 15 seats over 30 days with 45-minute founder onboarding), and Windows Early Access editions on the Store page (Home Shield Free, Founders Pro $29, Commercial $499). Contact founder Brad Holmes at bholmes@bradcoreos.com before sending payment.'
+      keys: ['pilot', 'price', 'commercial', 'buy', 'store', 'beta', 'access', 'license', 'contact', 'founder', 'founding', 'paypal', '2500'],
+      answer: 'The flagship INVAXIOM Founding Beta License is $2,500 for 90 days (up to 15 seats on Windows 10/11 x64), uniting INVAXIOM OS v3.6.5-Commercial, Guardian v1.4.2-Commercial, an offline Ed25519 license token, and 45-minute founder onboarding. We also offer the Guardian v1.4.2 Engineering Team Pilot ($1,500 for 15 seats / 30 days) and Guardian Early Access editions (Home Shield Free, Founders Pro $29, Commercial $499) via PayPal Business at /beta/.'
     },
     {
       keys: ['tess', 'who are you', 'voice', 'guide', 'merlin'],

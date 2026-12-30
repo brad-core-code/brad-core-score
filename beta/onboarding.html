@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-src 'none'; worker-src 'none'; media-src 'self'; manifest-src 'self'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07090c">
+  <meta name="description" content="INVAXIOM Beta Customer Welcome, Verified Download Integrity, Installation, Offline Ed25519 Activation, and Guided First-Run Onboarding.">
+  <meta name="invaxiom-api-base" content="">
+  <meta name="invaxiom-analytics-endpoint" content="">
+  <title>Welcome to INVAXIOM Beta — Customer Onboarding &amp; Verified Delivery</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/site/assets/invaxiom-beta.css">
+  <script defer src="/site/assets/invaxiom-analytics.js"></script>
+  <script defer src="/site/assets/invaxiom-beta.js"></script>
+</head>
+<body>
+  <header class="beta-header">
+    <div class="wrap beta-header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark">
+          <img src="/site/assets/media/invaxiom-omega.webp" alt="" width="26" height="26">
+        </span>
+        <span class="brand-title">
+          <strong>INVAXIOM</strong>
+          <span>CUSTOMER ONBOARDING PORTAL</span>
+        </span>
+      </a>
+
+      <nav class="beta-nav" aria-label="Onboarding navigation">
+        <a href="/beta/">Beta Launch</a>
+        <a href="#verification">Order Status</a>
+        <a href="#install-guide">Install &amp; Verify</a>
+        <a href="#first-run">First Run</a>
+        <a href="#support">Founder Support</a>
+      </nav>
+
+      <a class="btn btn-secondary" href="/beta/#checkout-panel">Select License</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="verification">
+      <div class="wrap">
+        <p class="kicker">Founding Customer Welcome // Verified Delivery &amp; Provenance</p>
+        <h1>Step into your <span>governed environment.</span></h1>
+        <p class="lead">
+          Welcome to INVAXIOM Beta. Every release package is delivered only after server-verified PayPal Business settlement, accompanied by its immutable SHA-256 provenance digest, offline Ed25519 license activation guide, and direct founder onboarding.
+        </p>
+
+        <!-- Server-Verified Fulfillment Status Card -->
+        <div class="card is-featured" id="onboarding-verification-card">
+          <p class="kicker" id="onboard-status-badge" style="margin-bottom:8px">VERIFICATION GATE · PREVIEW / AWAITING VERIFIED PAYPAL CAPTURE</p>
+          <p id="onboard-status-detail" style="margin:0 0 16px;color:var(--silver)">
+            No active verified PayPal Business fulfillment token is attached to this session. Browser redirects alone are never treated as proof of payment. Once your PayPal Business payment is verified server-side—or your PayPal Business Invoice is settled with Brad Holmes—your exact frozen release package download link, SHA-256 digest, and offline Ed25519 token delivery instructions appear here and in your receipt email.
+          </p>
+
+          <div id="verified-download-box" hidden style="padding-top:14px;border-top:1px solid var(--line)">
+            <p id="verified-receipt-meta" style="font-family:var(--font-mono);font-size:12px;color:var(--gold-bright);margin:0 0 10px"></p>
+            <p style="font-size:13px;color:var(--silver);margin:0 0 8px">Approved Frozen Artifact SHA-256 Digest:</p>
+            <code class="code-block" id="verified-artifact-hash"></code>
+            <a class="btn btn-primary" id="verified-download-link" href="#">Download Verified Frozen Package ↓</a>
+          </div>
+
+          <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:14px">
+            <a class="btn btn-primary" href="/beta/#checkout-panel">Secure Founding Beta License ↗</a>
+            <a class="btn btn-secondary" href="mailto:bholmes@bradcoreos.com?subject=INVAXIOM%20Beta%20Onboarding%20%26%20Delivery%20Support">Contact Founder Support ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         STEP-BY-STEP VERIFIED INSTALLATION & OFFLINE ACTIVATION
+         ================================================================ -->
+    <section class="section" id="install-guide" aria-labelledby="install-heading">
+      <div class="wrap">
+        <p class="kicker">Frozen Artifact Integrity &amp; Installation</p>
+        <h2 id="install-heading">Four steps from verified download to <span>fail-closed operation.</span></h2>
+
+        <div class="step-list">
+          <article class="card onboard-step">
+            <div class="step-num">01</div>
+            <div>
+              <h3 style="margin:0 0 6px;font-family:var(--font-display);color:var(--silver-bright)">Verify Frozen Package SHA-256 Integrity</h3>
+              <p style="margin:0 0 10px;color:var(--muted)">
+                Before extracting or running any INVAXIOM beta package on Windows 10/11 x64, confirm that the downloaded archive's SHA-256 digest matches the exact hash printed on your verified fulfillment receipt. Never run a modified or substituted package.
+              </p>
+              <code class="code-block" id="powershell-hash-cmd">Get-FileHash -Path ".\INVAXIOM-Founding-Beta-Win64-Package.zip" -Algorithm SHA256</code>
+              <button type="button" class="btn btn-secondary" id="copy-hash-cmd-btn">Copy PowerShell Checksum Command</button>
+            </div>
+          </article>
+
+          <article class="card onboard-step">
+            <div class="step-num">02</div>
+            <div>
+              <h3 style="margin:0 0 6px;font-family:var(--font-display);color:var(--silver-bright)">Stage on Supported Windows 10/11 x64 Host</h3>
+              <p style="margin:0;color:var(--muted)">
+                Extract the approved release archive into a dedicated local directory (e.g., <code>C:\INVAXIOM\</code>). Because private-beta release candidates are currently unsigned, Windows SmartScreen may prompt during first evaluation—confirm your SHA-256 digest in Step 01 before proceeding. Android and non-x64 environments are excluded from this release baseline.
+              </p>
+            </div>
+          </article>
+
+          <article class="card onboard-step">
+            <div class="step-num">03</div>
+            <div>
+              <h3 style="margin:0 0 6px;font-family:var(--font-display);color:var(--silver-bright)">Activate Offline Ed25519 License Token</h3>
+              <p style="margin:0;color:var(--muted)">
+                Your offline signed Ed25519 license token is delivered privately to your registered billing email following verified payment—never generated in the browser and never requiring a cloud telemetry check-in. Place the token file into the designated local license path specified in your release README and verify offline signature acceptance in the Win32 Control Center.
+              </p>
+            </div>
+          </article>
+
+          <article class="card onboard-step" id="first-run">
+            <div class="step-num">04</div>
+            <div>
+              <h3 style="margin:0 0 6px;font-family:var(--font-display);color:var(--silver-bright)">Guided First-Run Verification Checklist</h3>
+              <ul class="check-list" style="margin-bottom:0">
+                <li>Confirm initial default posture reports <strong>STATE_H0 (Fail-Closed)</strong> with zero unapproved external exports permitted.</li>
+                <li>Run a synthetic local text review and redaction pass inside Guardian before connecting any configured stdio MCP workflow.</li>
+                <li>Verify that your test refusal event is appended cleanly to the local tamper-evident WORM audit log.</li>
+                <li>Compare behavior against the browser teaching model in the <a href="/site/verification-lab.html" style="color:var(--gold-bright);text-decoration:underline">Civilian Verification Lab ↗</a>.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         FOUNDER ONBOARDING, SUPPORT & ECOSYSTEM EXPLORATION
+         ================================================================ -->
+    <section class="section" id="support">
+      <div class="wrap checkout-grid">
+        <div class="card">
+          <p class="kicker" style="margin-bottom:8px">Direct Engineering Access</p>
+          <h2 style="font-size:26px">45-Minute Founder Onboarding &amp; Support</h2>
+          <p style="color:var(--muted)">
+            Founding Beta ($2,500 · 90-day) and Guardian Team Pilot ($1,500 · 30-day) licensees receive a dedicated 45-minute live onboarding session with founder Brad Holmes plus a direct technical feedback channel for workflow configuration, log schema review, and exact-build verification.
+          </p>
+          <a class="btn btn-primary" href="mailto:bholmes@bradcoreos.com?subject=Schedule%20INVAXIOM%20Founder%20Onboarding">Schedule Founder Onboarding ↗</a>
+        </div>
+
+        <div class="card">
+          <p class="kicker" style="margin-bottom:8px">Continue Exploring</p>
+          <h2 style="font-size:26px">Explore the Full Ecosystem</h2>
+          <p style="color:var(--muted)">
+            Review the complete architectural doctrine, inspect versioned software evidence, or return to the immersive six-scene 3D environment.
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px">
+            <a class="btn btn-secondary" href="/">3D Experience ↗</a>
+            <a class="btn btn-secondary" href="/#scene-thesis">The Thesis ↗</a>
+            <a class="btn btn-secondary" href="/site/engineering-record.html">Engineering Record ↗</a>
+            <a class="btn btn-secondary" href="/site/platform.html">Platform Specs ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap beta-footer">
+    <span>© 2026 Brad-Core OS / INVAXIOM · Every signal finds a harbor. Every danger meets a shield.</span>
+    <span><a href="/">Home</a> · <a href="/beta/">Beta Launch</a> · <a href="/store.html">Store</a> · <a href="mailto:bholmes@bradcoreos.com">bholmes@bradcoreos.com</a></span>
+  </footer>
+</body>
+</html>

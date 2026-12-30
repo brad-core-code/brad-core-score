@@ -1,0 +1,18 @@
+{
+  "manifest_version": "1.0",
+  "note": "Stage approved frozen commercial release archives outside the public web root and record their exact SHA-256 hashes here. Never commit private signing keys, issuer material, or restricted defense binaries to the public repository.",
+  "artifacts": {
+    "invaxiom_founding_beta_bundle": {
+      "version": "INVAXIOM OS v3.6.5-Commercial + Guardian v1.4.2-Commercial",
+      "filename": "INVAXIOM-Founding-Beta-Win64-Package.zip",
+      "path": "/srv/invaxiom/releases/INVAXIOM-Founding-Beta-Win64-Package.zip",
+      "sha256": "REPLACE_WITH_EXACT_FROZEN_ARCHIVE_SHA256_HEX"
+    },
+    "guardian_v1_4_2_win64": {
+      "version": "Guardian v1.4.2-Commercial",
+      "filename": "INVAXIOM-Guardian-v1.4.2-Win64-Beta.zip",
+      "path": "/srv/invaxiom/releases/INVAXIOM-Guardian-v1.4.2-Win64-Beta.zip",
+      "sha256": "REPLACE_WITH_EXACT_FROZEN_GUARDIAN_SHA256_HEX"
+    }
+  }
+}
