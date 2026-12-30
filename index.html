@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#07080a">
   <meta name="description" content="INVAXIOM / BRAD-CORE OS — pioneering the Human–AI Operating System where intelligence proposes, architecture authorizes, and the Constitution governs.">
   <meta property="og:title" content="INVAXIOM — The Human–AI Operating System | BRAD-CORE OS">
-  <meta property="og:description" content="Every signal finds a harbor. Every danger meets a shield. Step into INVAXIOM: deterministic governance, Penta-Core C11 architecture, and intelligent protection.">
+  <meta property="og:description" content="Every signal finds a harbor. Every danger meets a shield. Step into INVAXIOM: the Human–AI Operating System.">
   <meta property="og:image" content="/og.jpg">
   <meta property="og:type" content="website">
   <title>INVAXIOM — The Human–AI Operating System | BRAD-CORE OS</title>
@@ -22,9 +22,19 @@
 <body>
   <a class="skip-link" href="#scene-arrival">Skip to INVAXIOM environment</a>
 
-  <!-- FIXED 3D OPERATING ENVIRONMENT CANVAS + GRACEFUL WEBGL FALLBACK -->
+  <!-- FIXED 3D OPERATING ENVIRONMENT: 6 SPATIAL ROOM BACKDROPS + THREE.JS PBR WORLD + WEBGL FALLBACK -->
   <div class="world-stage" aria-hidden="true">
+    <div class="room-backdrops">
+      <img class="room-layer is-active" data-room-scene="scene-arrival" src="/site/assets/media/env-01-portal.webp" alt="" width="1535" height="860" decoding="async">
+      <img class="room-layer" data-room-scene="scene-os" src="/site/assets/media/env-02-os-hall.webp" alt="" width="1024" height="1024" decoding="async">
+      <img class="room-layer" data-room-scene="scene-guardian" src="/site/assets/media/env-03-vault.webp" alt="" width="1528" height="860" decoding="async">
+      <img class="room-layer" data-room-scene="scene-ecosystem" src="/site/assets/media/env-04-observatory.webp" alt="" width="1536" height="1024" decoding="async">
+      <img class="room-layer" data-room-scene="scene-thesis" src="/site/assets/media/env-05-forge.webp" alt="" width="1408" height="768" decoding="async">
+      <img class="room-layer" data-room-scene="scene-access" src="/site/assets/media/env-06-command.webp" alt="" width="1024" height="1024" decoding="async">
+    </div>
+
     <canvas id="invaxiom-canvas"></canvas>
+
     <div class="webgl-fallback" id="webgl-fallback">
       <div class="fallback-emblem">
         <div class="fallback-ring fallback-ring-outer"></div>
@@ -35,6 +45,7 @@
         </picture>
       </div>
     </div>
+
     <div class="world-vignette"></div>
   </div>
 
@@ -55,10 +66,10 @@
       </a>
 
       <nav class="os-nav" id="os-nav" aria-label="Primary navigation">
+        <a class="nav-thesis" href="#scene-thesis" data-scene-link="scene-thesis">The Thesis</a>
         <a href="#scene-os" data-scene-link="scene-os">OS</a>
         <a href="#scene-guardian" data-scene-link="scene-guardian">Guardian</a>
         <a href="#scene-ecosystem" data-scene-link="scene-ecosystem">Ecosystem</a>
-        <a href="#scene-category" data-scene-link="scene-category">Category</a>
         <a href="#scene-access" data-scene-link="scene-access">Access</a>
         <a href="/site/verification-lab.html">Verification Lab</a>
         <a href="/site/engineering-record.html">Evidence</a>
@@ -82,7 +93,7 @@
     <a href="#scene-os" data-rail="scene-os" data-label="02 INVAXIOM OS">02</a>
     <a href="#scene-guardian" data-rail="scene-guardian" data-label="03 AI Firewall">03</a>
     <a href="#scene-ecosystem" data-rail="scene-ecosystem" data-label="04 Ecosystem">04</a>
-    <a href="#scene-category" data-rail="scene-category" data-label="05 Category">05</a>
+    <a href="#scene-thesis" data-rail="scene-thesis" data-label="05 The Thesis">05</a>
     <a href="#scene-access" data-rail="scene-access" data-label="06 Access">06</a>
   </nav>
 
@@ -93,7 +104,7 @@
     <section class="scene scene-arrival" id="scene-arrival" data-scene-index="0" aria-labelledby="arrival-heading">
       <div class="scene-inner arrival-layout">
         <div class="arrival-copy">
-          <div class="scene-meta">Scene 01 // Arrival · Governed Operating Environment</div>
+          <div class="scene-meta">Scene 01 // Arrival · Human–AI Operating System</div>
           <h1 id="arrival-heading">STEP INTO <span class="line-gold">INVAXIOM.</span></h1>
           <p class="arrival-statement">An entirely new human–AI operating environment.</p>
           <p class="arrival-tagline">Every signal finds a harbor. Every danger meets a shield.</p>
@@ -102,19 +113,22 @@
             <button type="button" class="btn btn-primary" id="enter-ecosystem-btn">
               Enter the Ecosystem <span aria-hidden="true">↘</span>
             </button>
-            <a class="btn btn-secondary" href="/site/verification-lab.html">
-              Try Verification Lab <span aria-hidden="true">↗</span>
+            <a class="btn btn-secondary" href="#scene-thesis">
+              The Category Creator Thesis <span aria-hidden="true">↓</span>
+            </a>
+            <a class="btn btn-ghost" href="/site/verification-lab.html">
+              Verification Lab <span aria-hidden="true">↗</span>
             </a>
           </div>
 
           <div class="arrival-telemetry" aria-label="Architectural baseline">
             <div class="telemetry-item">
-              <span>Core Runtime</span>
-              <strong>ISO C11 Microkernel</strong>
+              <span>Computing Category</span>
+              <strong>Human–AI Operating System</strong>
             </div>
             <div class="telemetry-item">
-              <span>Governance Model</span>
-              <strong>Penta-Core Separation</strong>
+              <span>Core Runtime</span>
+              <strong>Penta-Core ISO C11</strong>
             </div>
             <div class="telemetry-item">
               <span>Default Posture</span>
@@ -178,6 +192,7 @@
             <div class="artwork-switcher" role="group" aria-label="Official INVAXIOM OS artwork tracks">
               <button type="button" class="switcher-tab" data-os-poster="commercial" aria-pressed="true">INVAXIOM OS</button>
               <button type="button" class="switcher-tab" data-os-poster="defense" aria-pressed="false">Defense OS</button>
+              <button type="button" class="switcher-tab" data-os-poster="twin" aria-pressed="false">Digital Twin</button>
               <button type="button" class="switcher-tab" data-os-poster="chassis" aria-pressed="false">3U Chassis</button>
             </div>
 
@@ -192,6 +207,13 @@
               <picture>
                 <source srcset="/site/assets/media/invaxiom-defense.webp" type="image/webp">
                 <img src="/Gemini_Generated_Image_8979d58e6c2be95b.jpeg" alt="Official INVAXIOM Defense OS promotional artwork featuring SOSA/MOSA digital twin and zero-licensing baseline specifications" width="1080" height="1440" decoding="async">
+              </picture>
+            </div>
+
+            <div id="os-poster-twin" hidden>
+              <picture>
+                <source srcset="/site/assets/media/invaxiom-digital-twin.webp" type="image/webp">
+                <img src="/site/assets/digital-twin.webp" alt="BRAD-CORE OS v5.3 C11 Digital Twin showing D-Core, Sheriff OS, M-Core, and P-Core isolation boundaries" width="1200" height="669" decoding="async">
               </picture>
             </div>
 
@@ -235,7 +257,7 @@
               <button type="button" class="gate-btn" data-gate-mode="deny" aria-pressed="false">03 · Block Unauthorized Export</button>
             </div>
             <p class="gate-readout" id="guardian-gate-readout" role="status">
-              Default fail-closed state: all external AI outputs start locked at zero until explicit human or policy authorization is granted.
+              Default fail-closed state (0.00 V DC): all external AI outputs start locked at zero until explicit human or policy authorization is granted.
             </p>
           </div>
 
@@ -299,7 +321,7 @@
         <div class="scene-meta">Scene 04 // Collaborative Intelligence · Constitutional Boundaries</div>
         <h2 class="scene-title" id="ecosystem-heading">Intelligence and authority, <em>architecturally separated.</em></h2>
         <p class="scene-lead">
-          Distinct specialized systems collaborate inside INVAXIOM without collapsing power into a single model. Select any architectural member below to orient the 3D Penta-Core constellation and inspect its exact boundary.
+          Distinct specialized systems collaborate inside INVAXIOM without collapsing power into a single model. Select any architectural member below to orient the 3D Penta-Core constellation and inspect its official visual and exact boundary.
         </p>
 
         <div class="arch-panel doctrine-banner" aria-label="INVAXIOM governing philosophy">
@@ -345,7 +367,7 @@
             <button type="button" class="core-btn" data-core-id="s" aria-pressed="false">
               <div class="core-btn-head"><span class="core-glyph">Σ</span><span class="core-tag">Core 05 · Veto</span></div>
               <strong>Sheriff OS / Aegis</strong>
-              <small>Supervisory veto, interlocks, and Amy Infinity warrant handler.</small>
+              <small>Supervisory veto, Register 0x44 interlocks, and Amy warrant handler.</small>
             </button>
             <button type="button" class="core-btn" data-core-id="tess" aria-pressed="false">
               <div class="core-btn-head"><span class="core-glyph">Ω</span><span class="core-tag">OS Embodiment</span></div>
@@ -355,7 +377,7 @@
             <button type="button" class="core-btn core-btn-external" data-core-id="amy" aria-pressed="false">
               <div class="core-btn-head"><span class="core-glyph">∞</span><span class="core-tag">Separate Out-of-Band Continuity Blade</span></div>
               <strong>Amy Infinity &amp; Murphy</strong>
-              <small>Architecturally external containment &amp; continuity blade outside the primary five-core trust boundary.</small>
+              <small>Architecturally external Faraday enclave &amp; continuity blade outside the primary five-core trust boundary.</small>
             </button>
           </div>
 
@@ -363,7 +385,7 @@
             <p class="inspector-eyebrow" id="inspector-eyebrow">CORE 01 / DETERMINISTIC AUTHORITY</p>
             <h3 id="inspector-title">D-Core</h3>
             <p class="inspector-desc" id="inspector-desc">
-              Deterministic frame owner and sole positive actuation / execution authority within the governed C11 runtime, operating strictly under the Constitution of Autonomy.
+              Deterministic frame owner and sole positive actuation / execution authority within the governed ISO C11 runtime, operating strictly under the Constitution of Autonomy.
             </p>
             <div class="inspector-rule"></div>
             <p class="inspector-boundary" id="inspector-boundary">
@@ -371,12 +393,13 @@
             </p>
 
             <figure class="blade-figure">
-              <img data-inspector-visual="blades" src="/site/assets/media/invaxiom-blades.webp" alt="Conceptual two-blade hardware architecture showing primary blade and separate continuity blade" width="1280" height="714" decoding="async">
+              <img data-inspector-visual="blades" src="/site/assets/media/invaxiom-blades.webp" alt="Conceptual two-blade hardware architecture showing Blade 01 Infinium OS and Blade 02 Emmy Infinity" width="1280" height="714" decoding="async">
               <img data-inspector-visual="die" src="/site/assets/media/invaxiom-die.webp" alt="Conceptual silicon die and illuminated gold circuit traces representing deterministic microkernel pathways" width="1200" height="671" decoding="async" hidden>
               <img data-inspector-visual="schematic" src="/site/assets/media/invaxiom-schematic.webp" alt="BRAD-CORE OS v5.3 system architecture schematic showing separated cores and bounded ring buffers" width="1280" height="714" decoding="async" hidden>
+              <img data-inspector-visual="rack" src="/site/assets/media/invaxiom-rack.webp" alt="4-Slot 3U OpenVPX SOSA/MOSA testbed rack featuring Register 0x44 eFuse Sheriff MPU Enforcer and Emmy Clause WORM Ledger" width="1200" height="669" decoding="async" hidden>
               <img data-inspector-visual="companions" src="/site/assets/media/invaxiom-companions.webp" alt="INVAXIOM Nexus V4 Living Companions artwork featuring Merlin and Tess" width="1280" height="720" decoding="async" hidden>
               <img data-inspector-visual="amy" src="/site/assets/media/invaxiom-amy.webp" alt="Conceptual Amy Infinity Faraday Enclave out-of-band continuity module" width="1200" height="669" decoding="async" hidden>
-              <figcaption id="inspector-figcaption">Two blades · Distinct authority boundaries (conceptual architecture visualization, not a validated production assembly).</figcaption>
+              <figcaption id="inspector-figcaption">Two blades · Infinium OS Blade 01 and separate Emmy/Amy Infinity Blade 02 (conceptual architecture visualization).</figcaption>
             </figure>
           </aside>
         </div>
@@ -407,47 +430,30 @@
     </section>
 
     <!-- ================================================================
-         SCENE 5 — THE CATEGORY CREATOR
+         SCENE 5 — THE CATEGORY CREATOR THESIS (FOUNDATIONAL DECLARATION)
          ================================================================ -->
-    <section class="scene scene-category" id="scene-category" data-scene-index="4" aria-labelledby="category-heading">
+    <section class="scene scene-category" id="scene-thesis" data-scene-index="4" aria-labelledby="thesis-heading">
+      <div id="scene-category" class="sr-only" aria-hidden="true"></div>
       <div class="scene-inner">
         <div class="arch-panel category-monument">
-          <div class="category-layout">
+          <!-- Thesis Hero Declaration + Official Constitution Charter -->
+          <div class="thesis-header">
             <div>
-              <div class="scene-meta">Scene 05 // Category Creator · A New Computing Era</div>
-              <h2 class="sr-only" id="category-heading">The Human–AI Operating System Category</h2>
+              <div class="scene-meta">Scene 05 // Foundational Declaration · A New Computing Discipline</div>
+              <h2 class="thesis-title" id="thesis-heading">THE CATEGORY CREATOR <span>THESIS</span></h2>
 
-              <p class="category-quote">
-                “INVAXIOM is pioneering a new category of computing: the Human–AI Operating System. An integrated environment where human interaction, artificial intelligence, constitutional governance, deterministic execution, and intelligent protection converge into a unified operating architecture.”
+              <p class="thesis-core-declaration">
+                “INVAXIOM is pioneering a new category of computing: the Human–AI Operating System.”
               </p>
 
-              <div class="category-compare">
-                <div class="compare-col">
-                  <span>Legacy AI Software &amp; Wrappers</span>
-                  <ul>
-                    <li>Probabilistic models bolt onto legacy operating systems with implicit privileges.</li>
-                    <li>Safety relies on prompt guardrails inside the same intelligence proposing actions.</li>
-                    <li>Cloud-tethered opacity obscures audit trails and decision custody.</li>
-                    <li>Disconnected point tools fragment security, governance, and human control.</li>
-                  </ul>
-                </div>
-                <div class="compare-col is-invaxiom">
-                  <span>INVAXIOM · Human–AI Operating System</span>
-                  <ul>
-                    <li>Unified operating architecture built around deterministic separation of powers.</li>
-                    <li>Intelligence proposes through bounded conduits; independent architecture authorizes.</li>
-                    <li>Tamper-evident local WORM evidence custody and offline sovereignty by design.</li>
-                    <li>Human interaction, AI capability, constitutional governance, and protection converge.</li>
-                  </ul>
-                </div>
-              </div>
+              <p class="thesis-sub-declaration">
+                An integrated environment where human interaction, artificial intelligence, constitutional governance, deterministic execution, and intelligent protection converge into a unified operating architecture—not another application bolted onto legacy computing assumptions.
+              </p>
 
-              <div class="emmy-pledge">
-                <blockquote>
-                  <span>Emmy’s Promise · Why We Build</span>
-                  “Every signal finds a harbor. Every danger meets a shield.”
-                </blockquote>
-                <a class="btn btn-secondary" href="/site/about.html">Read Our Origin ↗</a>
+              <div class="action-row">
+                <a class="btn btn-primary" href="#scene-access">Institutional &amp; Commercial Pathways ↘</a>
+                <a class="btn btn-secondary" href="#scene-ecosystem">Explore Penta-Core Architecture ↑</a>
+                <a class="btn btn-ghost" href="/site/verification-lab.html">Test the Safety Gate ↗</a>
               </div>
             </div>
 
@@ -459,6 +465,136 @@
               <div class="artwork-bar">
                 <span>Constitution of Autonomy</span>
                 <button type="button" class="artwork-zoom-btn" data-lightbox-src="/site/assets/media/invaxiom-constitution.webp" data-lightbox-caption="The Constitution of Autonomy — Official INVAXIOM Charter Artwork">Inspect</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4-Way Architectural Distinction Matrix -->
+          <div class="distinction-section">
+            <p class="sub-kicker">01 // Architectural Distinction — Why This Is a New Category</p>
+            <div class="distinction-matrix">
+              <article class="distinction-card">
+                <span>Category 01 · Legacy</span>
+                <h3>Conventional Operating Systems</h3>
+                <p>Built to schedule processes and hardware for deterministic human programs—assuming authorized software can be trusted with ambient privileges rather than bounding autonomous reasoning.</p>
+              </article>
+              <article class="distinction-card">
+                <span>Category 02 · Bolted-On</span>
+                <h3>AI Assistants &amp; Wrappers</h3>
+                <p>Probabilistic models layered on top of legacy operating systems where safety relies on soft prompt rules inside the same intelligence proposing the actions.</p>
+              </article>
+              <article class="distinction-card">
+                <span>Category 03 · Reactive</span>
+                <h3>Cybersecurity Applications</h3>
+                <p>Point firewalls, endpoint agents, and post-hoc scanners inspecting activity after execution authority already exists—fragmenting protection from system architecture.</p>
+              </article>
+              <article class="distinction-card is-invaxiom">
+                <span>New Category · Unified</span>
+                <h3>INVAXIOM · Human–AI OS</h3>
+                <p>A unified operating environment where human interaction, AI capability, constitutional governance, deterministic execution, and intelligent protection are architecturally inseparable.</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Foundational Doctrine + 4-Stage Interactive Separation synced to 3D Monument -->
+          <div class="thesis-doctrine-block">
+            <p class="sub-kicker">02 // Foundational Doctrine · Syncs 3D Discipline Monument</p>
+            <p class="thesis-doctrine-motto">Intelligence proposes. Architecture authorizes. The Constitution governs.</p>
+
+            <div class="thesis-doctrine-tabs" role="group" aria-label="Inspect architectural separation pillars">
+              <button type="button" class="doctrine-tab" data-thesis-pillar="intelligence" aria-pressed="true">
+                <span>Pillar 01</span>
+                <strong>Intelligence</strong>
+              </button>
+              <button type="button" class="doctrine-tab" data-thesis-pillar="authority" aria-pressed="false">
+                <span>Pillar 02</span>
+                <strong>Authority</strong>
+              </button>
+              <button type="button" class="doctrine-tab" data-thesis-pillar="enforcement" aria-pressed="false">
+                <span>Pillar 03</span>
+                <strong>Enforcement</strong>
+              </button>
+              <button type="button" class="doctrine-tab" data-thesis-pillar="verification" aria-pressed="false">
+                <span>Pillar 04</span>
+                <strong>Verification</strong>
+              </button>
+            </div>
+
+            <div class="doctrine-detail-box" id="thesis-doctrine-detail" aria-live="polite">
+              <strong>Intelligence (P-Core Advisory Tier):</strong> Separating reasoning from authority lets AI models scale, analyze, and propose complex work without ever being able to expand their own permissions or directly actuate protected systems.
+            </div>
+          </div>
+
+          <!-- Explore the Thesis in Depth: 7 Pillars + Audience Perspective Switcher -->
+          <div class="thesis-depth-block">
+            <p class="sub-kicker">03 // Seven Architectural Foundations of the Category</p>
+            <div class="thesis-pillars-grid">
+              <article class="thesis-pillar">
+                <span>01 / CATEGORY</span>
+                <strong>New Human–AI Computing Category</strong>
+                <p>Establishes the Human–AI Operating System as a distinct computing discipline rather than an AI plugin.</p>
+              </article>
+              <article class="thesis-pillar">
+                <span>02 / SEPARATION</span>
+                <strong>Intelligence vs. Authority</strong>
+                <p>Proposal generation and positive execution permission are structurally divided across bounded interfaces.</p>
+              </article>
+              <article class="thesis-pillar">
+                <span>03 / CONSTITUTION</span>
+                <strong>Constitutional Governance</strong>
+                <p>Human-defined principles act as an enforceable operating law rather than advisory policy text.</p>
+              </article>
+              <article class="thesis-pillar">
+                <span>04 / EXECUTION</span>
+                <strong>Deterministic Actuation</strong>
+                <p>Controlled, fail-closed actuation architecture replaces ambient trust with explicit bounded authorization.</p>
+              </article>
+              <article class="thesis-pillar">
+                <span>05 / PROTECTION</span>
+                <strong>Integrated Protection</strong>
+                <p>Guardian defensive enforcement and out-of-band Amy Infinity containment operate natively inside the architecture.</p>
+              </article>
+              <article class="thesis-pillar">
+                <span>06 / UNIFIED</span>
+                <strong>Unified Ecosystem</strong>
+                <p>Replaces fragmented AI wrappers and reactive security tools with one coherent governed operating environment.</p>
+              </article>
+              <article class="thesis-pillar is-wide">
+                <span>07 / HUMAN SOVEREIGNTY</span>
+                <strong>Human-Centered Computing with Accountable Machine Intelligence</strong>
+                <p>Humans retain final consent, transparent evidence custody, and verifiable accountability across every machine action—guided natively by Tess without surrendering control.</p>
+              </article>
+            </div>
+
+            <!-- Institutional & Commercial Positioning Lens -->
+            <div class="audience-lens" aria-labelledby="audience-lens-title">
+              <p class="sub-kicker" id="audience-lens-title">04 // Institutional &amp; Commercial Positioning — Select Your Perspective</p>
+              <div class="audience-tabs" role="group" aria-label="Select audience perspective on the thesis">
+                <button type="button" class="audience-tab" data-audience="investors" aria-pressed="true">Investors</button>
+                <button type="button" class="audience-tab" data-audience="leaders" aria-pressed="false">Technology Leaders</button>
+                <button type="button" class="audience-tab" data-audience="defense" aria-pressed="false">Defense &amp; Government</button>
+                <button type="button" class="audience-tab" data-audience="partners" aria-pressed="false">Institutional Partners</button>
+                <button type="button" class="audience-tab" data-audience="commercial" aria-pressed="false">Commercial &amp; Early Adopters</button>
+              </div>
+              <div class="audience-panel" aria-live="polite">
+                <div class="audience-copy">
+                  <h4 id="audience-heading">Category Creation Beyond Point Security</h4>
+                  <p id="audience-text">
+                    As AI moves from chat windows into operational workflows, securing AI becomes an architectural platform market—not a single feature. INVAXIOM enters with an implemented ISO C11 microkernel, offline verification pilots, Guardian private beta, and a staged eight-pillar commercial roadmap grounded in documented software evidence.
+                  </p>
+                </div>
+                <a class="btn btn-secondary" id="audience-cta" href="/site/market.html">Inspect Market &amp; Strategy ↗</a>
+              </div>
+            </div>
+
+            <div class="emmy-pledge">
+              <blockquote>
+                <span>Emmy’s Promise · Why We Build</span>
+                “Every signal finds a harbor. Every danger meets a shield.”
+              </blockquote>
+              <div class="action-row">
+                <a class="btn btn-ghost" href="/site/about.html">Our Origin ↗</a>
+                <a class="btn btn-ghost" href="/site/products.html">All 8 Applications ↗</a>
               </div>
             </div>
           </div>
@@ -478,7 +614,6 @@
         </p>
 
         <div class="access-grid">
-          <!-- Offering 1: INVAXIOM OS & Verification Pilots -->
           <article class="arch-panel offer-card">
             <span class="offer-kicker">Foundation // Platform &amp; Diligence</span>
             <h3>INVAXIOM OS &amp; Offline Verification</h3>
@@ -496,7 +631,6 @@
             <p class="offer-fineprint">Scope, schema compatibility, and acceptance criteria are confirmed prior to engagement.</p>
           </article>
 
-          <!-- Offering 2: Guardian v1.4.2 Engineering Team Pilot -->
           <article class="arch-panel offer-card is-featured">
             <span class="offer-kicker">Lead Private Beta // Windows 10/11 x64</span>
             <h3>Guardian v1.4.2 Team Pilot</h3>
@@ -514,7 +648,6 @@
             <p class="offer-fineprint">Unsigned private-beta binaries · Android excluded · Written pilot agreement required · No certification claimed.</p>
           </article>
 
-          <!-- Offering 3: Guardian Early Access Store Editions -->
           <article class="arch-panel offer-card">
             <span class="offer-kicker">Civilian Software // Early Access Orders</span>
             <h3>Guardian Early Access</h3>
@@ -533,7 +666,6 @@
           </article>
         </div>
 
-        <!-- Preserved Ecosystem Directory -->
         <div class="arch-panel directory-band">
           <div>
             <div class="scene-meta" style="margin-bottom:10px">Complete Site Architecture</div>
@@ -579,7 +711,8 @@
       </div>
 
       <div class="footer-col">
-        <h4>Architecture</h4>
+        <h4>Architecture &amp; Thesis</h4>
+        <a href="#scene-thesis">The Category Creator Thesis</a>
         <a href="/site/platform.html">Penta-Core Platform</a>
         <a href="/site/verification-lab.html">Civilian Verification Lab</a>
         <a href="/site/engineering-record.html">Engineering Record</a>
@@ -602,9 +735,7 @@
     </div>
   </footer>
 
-  <!-- ================================================================
-       TESS — INTEGRATED ECOSYSTEM GUIDE HUD
-       ================================================================ -->
+  <!-- TESS — INTEGRATED ECOSYSTEM GUIDE HUD -->
   <aside class="tess-dock" aria-label="Tess ecosystem guide">
     <div class="tess-panel" id="tess-panel" role="dialog" aria-labelledby="tess-panel-title">
       <div class="tess-panel-head">
@@ -617,11 +748,12 @@
       </div>
 
       <div class="tess-message" id="tess-message" aria-live="polite">
-        Welcome to INVAXIOM. I’m Tess—your guide across the operating environment. Choose a topic below or ask about INVAXIOM OS, Guardian, the Penta-Core architecture, or commercial pilots.
+        Welcome to INVAXIOM. I’m Tess—your guide across the Human–AI Operating System. Explore The Category Creator Thesis, INVAXIOM OS, Guardian, or the Penta-Core architecture below.
       </div>
 
       <div class="tess-prompts" id="tess-prompts" aria-label="Suggested architectural questions">
-        <button type="button" class="tess-chip" data-tess-q="What is INVAXIOM OS?">What is INVAXIOM OS?</button>
+        <button type="button" class="tess-chip" data-tess-q="Explain the Category Creator Thesis">The Thesis</button>
+        <button type="button" class="tess-chip" data-tess-q="What is INVAXIOM OS?">INVAXIOM OS</button>
         <button type="button" class="tess-chip" data-tess-q="How does the Penta-Core work?">Penta-Core</button>
         <button type="button" class="tess-chip" data-tess-q="What does Guardian protect?">Guardian</button>
         <button type="button" class="tess-chip" data-tess-q="What commercial pilots are available?">Pilots &amp; Access</button>
@@ -629,7 +761,7 @@
 
       <form class="tess-form" id="tess-form">
         <label class="sr-only" for="tess-input">Ask Tess about INVAXIOM</label>
-        <input id="tess-input" type="text" maxlength="200" placeholder="Ask about architecture, Guardian, evidence…" autocomplete="off">
+        <input id="tess-input" type="text" maxlength="200" placeholder="Ask about the Thesis, OS, Guardian, Amy…" autocomplete="off">
         <button type="submit">Ask</button>
       </form>
 
@@ -648,7 +780,7 @@
       <img class="tess-avatar" src="/site/assets/media/tess-portrait.webp" alt="" width="38" height="38">
       <span class="tess-launcher-text">
         <strong>TESS</strong>
-        <span id="tess-launcher-scene">01 · Ecosystem Guide</span>
+        <span id="tess-launcher-scene">01 · Arrival</span>
       </span>
     </button>
   </aside>

@@ -184,15 +184,38 @@ button {
   z-index: 0;
   pointer-events: none;
   overflow: hidden;
-  background:
-    radial-gradient(ellipse 72% 58% at 68% 42%, rgba(200, 162, 83, 0.08), transparent 62%),
-    radial-gradient(ellipse 56% 48% at 24% 68%, rgba(122, 163, 184, 0.06), transparent 65%),
-    linear-gradient(180deg, #07080a 0%, #0b0e13 48%, #07080a 100%);
+  background: #07080a;
+}
+
+.room-backdrops {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.room-layer {
+  position: absolute;
+  inset: -2%;
+  width: 104%;
+  height: 104%;
+  object-fit: cover;
+  opacity: 0;
+  transform: scale(1.04);
+  filter: saturate(0.76) contrast(1.06) brightness(0.54);
+  transition: opacity 0.95s var(--ease-cinematic), transform 1.4s var(--ease-cinematic);
+  will-change: opacity, transform;
+}
+
+.room-layer.is-active {
+  opacity: 0.42;
+  transform: scale(1);
 }
 
 #invaxiom-canvas {
   position: absolute;
   inset: 0;
+  z-index: 1;
   width: 100%;
   height: 100%;
   display: block;
@@ -202,9 +225,10 @@ button {
 .world-vignette {
   position: absolute;
   inset: 0;
+  z-index: 2;
   background:
-    radial-gradient(ellipse 85% 75% at 50% 50%, transparent 38%, rgba(7, 8, 10, 0.72) 100%),
-    linear-gradient(90deg, rgba(7, 8, 10, 0.72) 0%, rgba(7, 8, 10, 0.22) 52%, rgba(7, 8, 10, 0.45) 100%);
+    radial-gradient(ellipse 84% 72% at 52% 48%, rgba(7, 8, 10, 0.16) 28%, rgba(7, 8, 10, 0.82) 100%),
+    linear-gradient(90deg, rgba(7, 8, 10, 0.82) 0%, rgba(7, 8, 10, 0.36) 52%, rgba(7, 8, 10, 0.62) 100%);
   pointer-events: none;
 }
 
@@ -1246,35 +1270,330 @@ main {
 }
 
 /* ==========================================================================
-   SCENE 5 — THE CATEGORY CREATOR
+   SCENE 5 — THE CATEGORY CREATOR THESIS
    ========================================================================== */
 
+.os-nav a.nav-thesis {
+  color: var(--gold-bright);
+  padding: 6px 10px;
+  border: 1px solid rgba(200, 162, 83, 0.35);
+  border-radius: 3px;
+  background: rgba(200, 162, 83, 0.08);
+}
+
+.os-nav a.nav-thesis::after {
+  display: none;
+}
+
+.os-nav a.nav-thesis:hover,
+.os-nav a.nav-thesis[aria-current="true"] {
+  border-color: var(--gold-bright);
+  background: rgba(200, 162, 83, 0.2);
+  color: #fff6dc;
+}
+
 .scene-category {
-  min-height: 92svh;
+  min-height: 110svh;
   text-align: left;
+  padding-top: clamp(104px, 12vh, 148px);
 }
 
 .category-monument {
-  padding: clamp(30px, 4.5vw, 54px);
+  padding: clamp(28px, 4.2vw, 56px);
   border-top: 2px solid var(--gold);
+  border-color: rgba(200, 162, 83, 0.34);
+  background: linear-gradient(170deg, rgba(20, 23, 30, 0.88) 0%, rgba(10, 12, 16, 0.92) 55%, rgba(16, 18, 24, 0.9) 100%);
+  box-shadow: 0 36px 96px rgba(0, 0, 0, 0.65), 0 0 80px rgba(200, 162, 83, 0.08);
   position: relative;
 }
 
-.category-layout {
+.thesis-header {
   display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr);
+  grid-template-columns: minmax(0, 1.38fr) minmax(0, 0.62fr);
   gap: clamp(28px, 4vw, 48px);
-  align-items: center;
+  align-items: start;
+  padding-bottom: 34px;
+  border-bottom: 1px solid var(--line);
 }
 
-.category-quote {
+.thesis-title {
   font-family: var(--font-display);
-  font-size: clamp(1.45rem, 2.75vw, 2.35rem);
-  font-weight: 500;
-  line-height: 1.28;
-  letter-spacing: -0.025em;
+  font-size: clamp(2.1rem, 4.6vw, 3.85rem);
+  font-weight: 700;
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
   color: var(--silver-bright);
-  margin: 0 0 30px;
+  margin: 0 0 22px;
+}
+
+.thesis-title span {
+  color: var(--gold-bright);
+}
+
+.thesis-core-declaration {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.4vw, 2.05rem);
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  color: var(--silver-bright);
+  margin: 0 0 18px;
+  padding-left: 20px;
+  border-left: 3px solid var(--gold);
+}
+
+.thesis-sub-declaration {
+  font-size: clamp(0.98rem, 1.25vw, 1.12rem);
+  line-height: 1.72;
+  color: var(--silver);
+  margin: 0 0 24px;
+  max-width: 62ch;
+}
+
+/* 4-Column Architectural Distinction Matrix */
+.distinction-section {
+  padding: 32px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.sub-kicker {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin: 0 0 16px;
+}
+
+.distinction-matrix {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.distinction-card {
+  padding: 20px;
+  border-radius: 5px;
+  border: 1px solid var(--line);
+  background: rgba(9, 11, 15, 0.78);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.distinction-card.is-invaxiom {
+  border-color: var(--gold);
+  background: linear-gradient(160deg, rgba(200, 162, 83, 0.16), rgba(12, 15, 20, 0.92));
+  box-shadow: 0 0 36px rgba(200, 162, 83, 0.12);
+}
+
+.distinction-card span {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--silver-dim);
+}
+
+.distinction-card.is-invaxiom span {
+  color: var(--gold-bright);
+}
+
+.distinction-card h3 {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--silver-bright);
+  margin: 0;
+}
+
+.distinction-card p {
+  font-size: 13px;
+  line-height: 1.58;
+  color: var(--silver-muted);
+  margin: 0;
+}
+
+.distinction-card.is-invaxiom p {
+  color: var(--silver);
+}
+
+/* Interactive 4-Pillar Doctrine Separation Bar synced to 3D Monument */
+.thesis-doctrine-block {
+  padding: 32px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.thesis-doctrine-motto {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.5vw, 2.15rem);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  color: var(--gold-bright);
+  margin: 0 0 18px;
+}
+
+.thesis-doctrine-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.doctrine-tab {
+  text-align: left;
+  padding: 14px 16px;
+  background: rgba(12, 15, 20, 0.85);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: border-color 0.25s, background 0.25s, transform 0.25s;
+}
+
+.doctrine-tab:hover {
+  border-color: var(--gold-line);
+  transform: translateY(-2px);
+}
+
+.doctrine-tab[aria-pressed="true"] {
+  border-color: var(--gold);
+  background: rgba(200, 162, 83, 0.14);
+}
+
+.doctrine-tab span {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.16em;
+  color: var(--gold);
+  margin-bottom: 4px;
+}
+
+.doctrine-tab strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 15px;
+  color: var(--silver-bright);
+}
+
+.doctrine-detail-box {
+  padding: 18px 20px;
+  background: rgba(8, 10, 14, 0.86);
+  border: 1px solid var(--line-strong);
+  border-left: 3px solid var(--gold);
+  border-radius: 4px;
+  font-size: 14.5px;
+  line-height: 1.68;
+  color: var(--silver);
+}
+
+/* Explore the Thesis in Depth: 7 Core Pillars + Audience Lens */
+.thesis-depth-block {
+  padding: 32px 0 0;
+}
+
+.thesis-pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.thesis-pillar {
+  padding: 16px;
+  background: rgba(11, 14, 19, 0.8);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+}
+
+.thesis-pillar.is-wide {
+  grid-column: span 2;
+}
+
+.thesis-pillar span {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.16em;
+  color: var(--gold);
+  margin-bottom: 6px;
+}
+
+.thesis-pillar strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 14.5px;
+  color: var(--silver-bright);
+  margin-bottom: 4px;
+}
+
+.thesis-pillar p {
+  font-size: 12.5px;
+  line-height: 1.52;
+  color: var(--silver-muted);
+  margin: 0;
+}
+
+.audience-lens {
+  padding: 22px;
+  border: 1px solid var(--line-strong);
+  border-radius: 6px;
+  background: rgba(9, 11, 15, 0.84);
+}
+
+.audience-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.audience-tab {
+  padding: 8px 13px;
+  background: rgba(17, 21, 28, 0.9);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--silver-muted);
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s, background 0.2s;
+}
+
+.audience-tab:hover,
+.audience-tab[aria-pressed="true"] {
+  border-color: var(--gold);
+  color: var(--gold-bright);
+  background: rgba(200, 162, 83, 0.14);
+}
+
+.audience-panel {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.audience-copy {
+  flex: 1 1 420px;
+}
+
+.audience-copy h4 {
+  font-family: var(--font-display);
+  font-size: 18px;
+  color: var(--silver-bright);
+  margin: 0 0 6px;
+}
+
+.audience-copy p {
+  font-size: 14px;
+  line-height: 1.62;
+  color: var(--silver);
+  margin: 0;
 }
 
 .artwork-frame.is-landscape picture,
@@ -1288,69 +1607,6 @@ main {
   aspect-ratio: 16 / 9;
   object-fit: cover;
   background: #0a0c10;
-}
-
-.category-compare {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
-  padding-top: 28px;
-  border-top: 1px solid var(--line);
-}
-
-.compare-col {
-  padding: 22px;
-  border-radius: 5px;
-  border: 1px solid var(--line);
-  background: rgba(9, 11, 15, 0.72);
-}
-
-.compare-col.is-invaxiom {
-  border-color: var(--gold-line);
-  background: linear-gradient(160deg, rgba(200, 162, 83, 0.1), rgba(11, 14, 19, 0.88));
-}
-
-.compare-col span {
-  display: block;
-  font-family: var(--font-mono);
-  font-size: 10px;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--silver-muted);
-  margin-bottom: 12px;
-}
-
-.compare-col.is-invaxiom span {
-  color: var(--gold-bright);
-}
-
-.compare-col ul {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: grid;
-  gap: 10px;
-  font-size: 14px;
-  color: var(--silver);
-}
-
-.compare-col li {
-  padding-left: 18px;
-  position: relative;
-}
-
-.compare-col li::before {
-  content: '—';
-  position: absolute;
-  left: 0;
-  color: var(--silver-dim);
-}
-
-.compare-col.is-invaxiom li::before {
-  content: '◆';
-  color: var(--gold);
-  font-size: 10px;
-  top: 2px;
 }
 
 .emmy-pledge {
@@ -1886,11 +2142,14 @@ main {
   .scene-rail {
     display: none;
   }
-  .access-grid {
-    grid-template-columns: 1fr;
-  }
+  .access-grid,
   .directory-band {
     grid-template-columns: 1fr;
+  }
+  .distinction-matrix,
+  .thesis-doctrine-tabs,
+  .thesis-pillars-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -1898,8 +2157,7 @@ main {
   .arrival-layout,
   .split-stage,
   .ecosystem-grid,
-  .category-layout,
-  .category-compare,
+  .thesis-header,
   .doctrine-banner,
   .footer-inner {
     grid-template-columns: 1fr;
@@ -1948,10 +2206,16 @@ main {
   }
   .spec-grid,
   .core-selector-grid,
+  .distinction-matrix,
+  .thesis-doctrine-tabs,
+  .thesis-pillars-grid,
   .evidence-strip,
   .arrival-telemetry,
   .directory-links {
     grid-template-columns: 1fr;
+  }
+  .thesis-pillar.is-wide {
+    grid-column: span 1;
   }
   .hud-pill-btn span {
     display: none;

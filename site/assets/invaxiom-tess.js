@@ -38,14 +38,14 @@
     'scene-ecosystem': {
       short: '04 · Ecosystem',
       status: 'SCENE 04 // PENTA-CORE ECOSYSTEM',
-      next: 'scene-category',
+      next: 'scene-thesis',
       intro: 'Here intelligence and authority are architecturally separated: Intelligence proposes. Architecture authorizes. The Constitution governs. Select any core to inspect its boundary.'
     },
-    'scene-category': {
-      short: '05 · Category',
-      status: 'SCENE 05 // CATEGORY CREATOR',
+    'scene-thesis': {
+      short: '05 · The Thesis',
+      status: 'SCENE 05 // THE CATEGORY CREATOR THESIS',
       next: 'scene-access',
-      intro: 'INVAXIOM is pioneering the Human–AI Operating System category—bringing human interaction, artificial intelligence, constitutional governance, deterministic execution, and protection into one architecture.'
+      intro: 'This is The Category Creator Thesis: INVAXIOM is pioneering the Human–AI Operating System—separating Intelligence, Authority, Enforcement, and Verification into one unified governed architecture.'
     },
     'scene-access': {
       short: '06 · Access',
@@ -57,16 +57,20 @@
 
   const GUIDE_ENTRIES = [
     {
+      keys: ['thesis', 'category', 'new computing', 'discipline', 'different', 'why', 'emmy', 'promise', 'harbor', 'shield'],
+      answer: 'The Category Creator Thesis declares that INVAXIOM is pioneering a new category of computing: the Human–AI Operating System. Unlike conventional OSes, bolted-on AI assistants, or reactive security apps, INVAXIOM unites human interaction, artificial intelligence, constitutional governance, deterministic execution, and intelligent protection under one doctrine: Intelligence proposes. Architecture authorizes. The Constitution governs. Every signal finds a harbor. Every danger meets a shield.'
+    },
+    {
       keys: ['invaxiom os', 'operating system', 'microkernel', 'c11', 'three-world', 'worm', 'clamp', '1600'],
       answer: 'INVAXIOM OS is the foundation of the ecosystem: an implemented native ISO C11 microkernel with a Penta-Core engine, 1,600 Hz monotonic clamp architecture, Three-World Isolation, tamper-evident WORM ledger custody, and offline sovereignty. Recorded software evidence remains distinct from physical hardware validation.'
     },
     {
       keys: ['penta', 'five core', 'd-core', 'm-core', 'g-core', 'p-core', 'sheriff', 'aegis', 'constitution', 'propose', 'authorize'],
-      answer: 'Our governing doctrine is: Intelligence proposes. Architecture authorizes. The Constitution governs. The Penta-Core separates roles across D-Core (deterministic authority), M-Core (cryptography and WORM ledger custody via Myrna), G-Core (Emmy Axiom watchdog and Chaos Engine), P-Core (bounded advisory intelligence), and Sheriff OS / Aegis (supervisory veto and interlocks).'
+      answer: 'Our governing doctrine is: Intelligence proposes. Architecture authorizes. The Constitution governs. The Penta-Core separates roles across D-Core (deterministic authority), M-Core (cryptography and WORM ledger custody via Myrna), G-Core (Emmy Axiom watchdog and Chaos Engine), P-Core (bounded advisory intelligence), and Sheriff OS / Aegis (supervisory veto and Register 0x44 interlocks).'
     },
     {
-      keys: ['amy', 'infinity', 'murphy', 'blade', 'continuity'],
-      answer: 'Amy Infinity is a separate out-of-band continuity and containment blade outside the primary five-core trust boundary—not a sixth core inside BRAD-CORE. Murphy serves as the adversarial Reverse Chaos Engine under Amy’s authority, Sheriff OS handles Amy and warrant packets, and M-Core retains evidence custody.'
+      keys: ['amy', 'infinity', 'murphy', 'blade', 'continuity', 'faraday'],
+      answer: 'Amy Infinity is a separate out-of-band continuity and containment blade (modeled as the Amy Infinity Faraday Enclave) outside the primary five-core trust boundary—not a sixth core inside BRAD-CORE. Murphy serves as the adversarial Reverse Chaos Engine under Amy’s authority, Sheriff OS handles Amy and warrant packets, and M-Core retains evidence custody.'
     },
     {
       keys: ['guardian', 'firewall', 'protect', 'windows', 'redaction', 'export', 'mcp'],
@@ -79,10 +83,6 @@
     {
       keys: ['tess', 'who are you', 'voice', 'guide', 'merlin'],
       answer: 'I’m Tess—the operating-system embodiment with my own D-Core and evolving P-Core, serving as your guide across the INVAXIOM environment. Here on the website, I run as a deterministic curated guide using your browser’s local Australian English voice when installed—no live AI backend is connected and no audio is stored.'
-    },
-    {
-      keys: ['category', 'different', 'why', 'emmy', 'promise', 'harbor', 'shield'],
-      answer: 'INVAXIOM is pioneering a new category of computing: the Human–AI Operating System. Built from Emmy’s Promise—that a critical warning should never silently disappear—it unites human interaction, AI, constitutional governance, deterministic execution, and intelligent protection. Every signal finds a harbor. Every danger meets a shield.'
     },
     {
       keys: ['evidence', 'verified', 'test', 'hardware', 'validation', 'certified', 'lab'],

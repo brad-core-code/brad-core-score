@@ -44,11 +44,11 @@ const CORE_SPECS = {
   s: {
     eyebrow: 'CORE 05 / SUPERVISORY VETO & INTERLOCK',
     title: 'Sheriff OS / Aegis',
-    desc: 'Fifth member of the primary Penta-Core architecture preserving supervisory veto and interlock authority. Sheriff OS also handles Amy Infinity and authorizes warrant packets.',
+    desc: 'Fifth member of the primary Penta-Core architecture preserving supervisory veto and Register 0x44 interlock authority. Sheriff OS also handles Amy Infinity and authorizes warrant packets.',
     boundary: 'Boundary rule: Sheriff/Aegis operates as an independent enforcement member inside the primary trust boundary—separate from proposal generation.',
     angle: (Math.PI * 8) / 5,
-    visual: 'blades',
-    caption: 'Sheriff OS / Aegis · Independent enforcement & warrant-packet authority bridging the primary blade and Amy Infinity.'
+    visual: 'rack',
+    caption: '4-Slot 3U OpenVPX SOSA/MOSA rack concept · Register 0x44 eFuse Sheriff MPU Enforcer & Emmy Clause WORM Ledger.'
   },
   tess: {
     eyebrow: 'OS EMBODIMENT / HUMAN–AI INTERFACE',
@@ -67,6 +67,58 @@ const CORE_SPECS = {
     angle: Math.PI,
     visual: 'amy',
     caption: 'Amy Infinity Faraday Enclave · Separate out-of-band continuity module concept (not validated production hardware).'
+  }
+};
+
+const THESIS_PILLARS = {
+  intelligence: {
+    html: '<strong>Intelligence (P-Core Advisory Tier):</strong> Separating reasoning from authority lets AI models scale, analyze, and propose complex work without ever being able to expand their own permissions or directly actuate protected systems.',
+    index: 0
+  },
+  authority: {
+    html: '<strong>Authority (D-Core Deterministic Boundary):</strong> A proposal is never permission. Positive actuation authority resides exclusively inside the deterministic D-Core runtime evaluating bounded conduits against explicit constitutional rules.',
+    index: 1
+  },
+  enforcement: {
+    html: '<strong>Enforcement (Sheriff OS / Aegis · Guardian · Amy Infinity):</strong> Independent veto, fail-closed Guardian defense, and out-of-band Amy Infinity containment enforce boundaries even if advisory intelligence fails or attempts unauthorized exports.',
+    index: 2
+  },
+  verification: {
+    html: '<strong>Verification (M-Core WORM Ledger · Three-World Isolation):</strong> Every authorization decision is recorded into tamper-evident cryptographic custody with explicit evidence tiers separating software tests from independent verification and physical hardware validation.',
+    index: 3
+  }
+};
+
+const AUDIENCE_LENSES = {
+  investors: {
+    heading: 'Category Creation Beyond Point Security',
+    text: 'As AI moves from chat windows into operational workflows, securing AI becomes an architectural platform market—not a single feature. INVAXIOM enters with an implemented ISO C11 microkernel, offline verification pilots, Guardian private beta, and a staged eight-pillar commercial roadmap grounded in documented software evidence.',
+    ctaLabel: 'Inspect Market & Strategy ↗',
+    ctaHref: '/site/market.html'
+  },
+  leaders: {
+    heading: 'Replace Bolted-On Guardrails with Governed Architecture',
+    text: 'CTOs and security architects face a structural dilemma: prompt filters live inside the untrusted model, while legacy OS permissions grant ambient access. INVAXIOM separates advisory intelligence from deterministic execution across fixed-size conduits and verifiable local custody.',
+    ctaLabel: 'Inspect Platform Architecture ↗',
+    ctaHref: '/site/platform.html'
+  },
+  defense: {
+    heading: 'Deterministic Governance & Zero-Licensing Air-Gapped Baselines',
+    text: 'Defense and sovereign programs require fail-closed authority, zero cloud dependency, reproducible builds, and clear evidence boundaries. INVAXIOM maintains a shared Penta-Core C11 baseline with SOSA/MOSA digital-twin testbeds while keeping software evidence strictly distinct from physical hardware validation.',
+    ctaLabel: 'Review Engineering Record ↗',
+    ctaHref: '/site/engineering-record.html'
+  },
+  partners: {
+    heading: 'Verifiable Boundaries for Regulated & Safety-Critical Institutions',
+    text: 'Healthcare, critical infrastructure, robotics, and institutional teams need accountable decision trails and offline verification before live deployment. Begin with offline log-replay assessment, scoped verification pilots, and the Constitution of Autonomy learning track.',
+    ctaLabel: 'Explore All 8 Applications ↗',
+    ctaHref: '/site/products.html'
+  },
+  commercial: {
+    heading: 'Immediate Local Control for Teams & Early Adopters',
+    text: 'Experience the INVAXIOM safety gate in the browser Verification Lab, evaluate Guardian v1.4.2 in a 15-seat Windows MCP Engineering Team Pilot ($1,500 / 30 days), or request Windows Early Access editions (Home Shield Free, Founders Pro $29, Commercial $499).',
+    ctaLabel: 'Open Commercial Access ↘',
+    ctaHref: '#scene-access'
   }
 };
 
@@ -93,7 +145,7 @@ const SCENE_IDS = [
   'scene-os',
   'scene-guardian',
   'scene-ecosystem',
-  'scene-category',
+  'scene-thesis',
   'scene-access'
 ];
 
@@ -580,34 +632,81 @@ class InvaxiomWorld {
   }
 
   buildCategoryMonument() {
-    // Scene 5 & 6: Sovereign Axial Horizon Arches (z = -72 to -90)
+    // Scene 5 & 6: Dedicated 3D Category Creator Thesis Sovereign Monument (z = -72 to -90)
     this.monumentGroup = new THREE.Group();
-    this.monumentGroup.position.set(0, 0, -72);
+    this.monumentGroup.position.set(0, 0.1, -72);
 
+    // Monumental outer brushed-silver astrolabe arch & inner gold meridian ring
     const archA = new THREE.Mesh(
-      new THREE.TorusGeometry(4.4, 0.045, 16, 128, Math.PI * 1.25),
+      new THREE.TorusGeometry(4.6, 0.055, 16, 128, Math.PI * 1.4),
       this.matSilver
     );
-    archA.rotation.z = -Math.PI * 0.125;
+    archA.rotation.z = -Math.PI * 0.2;
     this.monumentGroup.add(archA);
 
     const archB = new THREE.Mesh(
-      new THREE.TorusGeometry(3.55, 0.03, 16, 128, Math.PI * 1.5),
+      new THREE.TorusGeometry(3.75, 0.036, 16, 128, Math.PI * 1.65),
       this.matGold
     );
-    archB.rotation.z = Math.PI * 0.75;
-    archB.position.z = -1.6;
+    archB.rotation.z = Math.PI * 0.72;
+    archB.position.z = -1.2;
     this.monumentGroup.add(archB);
 
+    // Central Sovereign Constitutional Crown Core
+    this.thesisCrown = new THREE.Mesh(
+      new THREE.OctahedronGeometry(0.92, 0),
+      this.matGoldGlow
+    );
+    this.monumentGroup.add(this.thesisCrown);
+
+    // 4 Interactive Architectural Separation Pillars (Intelligence / Authority / Enforcement / Verification)
+    this.thesisPillarRing = new THREE.Group();
+    this.thesisPillarMeshes = [];
+    this.targetThesisAngle = 0;
+    this.currentThesisAngle = 0;
+
+    const pillarGeo = new THREE.BoxGeometry(0.42, 2.35, 0.42);
+    for (let i = 0; i < 4; i++) {
+      const a = (i * Math.PI) / 2;
+      const mat = this.matSilver.clone();
+      const pillar = new THREE.Mesh(pillarGeo, mat);
+      pillar.position.set(Math.sin(a) * 2.85, 0, Math.cos(a) * 2.85);
+      pillar.rotation.y = a;
+      this.thesisPillarRing.add(pillar);
+      this.thesisPillarMeshes.push(pillar);
+    }
+    this.thesisPillarRing.rotation.x = 0.24;
+    this.monumentGroup.add(this.thesisPillarRing);
+
+    // Dedicated golden chamber spotlight for Scene 5 monument
+    const thesisLight = new THREE.PointLight(0xe5c67d, 36, 36, 1.5);
+    thesisLight.position.set(0, 2.4, 3.2);
+    this.monumentGroup.add(thesisLight);
+
+    // Scene 6 calm sovereign horizon ring
     const horizonRing = new THREE.Mesh(
-      new THREE.TorusGeometry(6.8, 0.025, 12, 128),
+      new THREE.TorusGeometry(6.8, 0.028, 12, 128),
       this.matGold
     );
     horizonRing.rotation.x = Math.PI / 2;
-    horizonRing.position.set(0, -2.4, -15);
+    horizonRing.position.set(0, -2.4, -16);
     this.monumentGroup.add(horizonRing);
 
     this.scene.add(this.monumentGroup);
+    this.highlightThesisPillar(0);
+  }
+
+  highlightThesisPillar(index) {
+    if (!this.thesisPillarMeshes) return;
+    this.targetThesisAngle = -(index * Math.PI) / 2;
+    this.thesisPillarMeshes.forEach((mesh, idx) => {
+      const active = idx === index;
+      mesh.material.color.setHex(active ? 0xe9cb85 : 0xc6cfd9);
+      mesh.material.emissive.setHex(active ? 0xc8a253 : 0x000000);
+      mesh.material.emissiveIntensity = active ? 0.9 : 0;
+      mesh.scale.y = active ? 1.18 : 0.92;
+    });
+    if (this.reducedMotion) this.renderFrame();
   }
 
   buildAtmosphericMotes() {
@@ -826,8 +925,16 @@ class InvaxiomWorld {
     this.currentConstellationAngle += (this.targetConstellationAngle - this.currentConstellationAngle) * lerpRate;
     this.pentaGroup.rotation.y = this.currentConstellationAngle + this.elapsed * 0.09;
 
-    // Scene 5: Monument rings
-    this.monumentGroup.rotation.z = Math.sin(this.elapsed * 0.15) * 0.05;
+    // Scene 5: Dedicated Category Creator Thesis 3D Sovereign Monument
+    this.monumentGroup.rotation.z = Math.sin(this.elapsed * 0.14) * 0.04;
+    if (this.thesisCrown) {
+      this.thesisCrown.rotation.y = this.elapsed * 0.35;
+      this.thesisCrown.rotation.x = Math.sin(this.elapsed * 0.5) * 0.2;
+    }
+    if (this.thesisPillarRing) {
+      this.currentThesisAngle += (this.targetThesisAngle - this.currentThesisAngle) * lerpRate;
+      this.thesisPillarRing.rotation.y = this.currentThesisAngle + this.elapsed * 0.06;
+    }
 
     // Atmospheric motes slow drift
     this.motes.rotation.z = this.elapsed * 0.015;
@@ -913,10 +1020,11 @@ if (enterBtn) {
   });
 }
 
-// Active Scene Observer -> updates nav, right spatial rail, and notifies Tess
+// Active Scene Observer -> updates nav, right spatial rail, Merlin 6-room backdrops, and notifies Tess
 const scenes = SCENE_IDS.map((id) => document.getElementById(id)).filter(Boolean);
 const railLinks = [...document.querySelectorAll('[data-rail]')];
 const navSceneLinks = [...document.querySelectorAll('[data-scene-link]')];
+const roomLayers = [...document.querySelectorAll('[data-room-scene]')];
 
 function setActiveScene(sceneId) {
   railLinks.forEach((a) => {
@@ -929,6 +1037,9 @@ function setActiveScene(sceneId) {
     const active = a.dataset.sceneLink === sceneId;
     if (active) a.setAttribute('aria-current', 'true');
     else a.removeAttribute('aria-current');
+  });
+  roomLayers.forEach((img) => {
+    img.classList.toggle('is-active', img.dataset.roomScene === sceneId);
   });
   window.dispatchEvent(new CustomEvent('invaxiom:scene-change', { detail: { sceneId } }));
 }
@@ -946,12 +1057,47 @@ if ('IntersectionObserver' in window && scenes.length) {
         setActiveScene(best.target.id);
       }
     },
-    { threshold: [0.3, 0.55] }
+    { threshold: [0.22, 0.45] }
   );
   scenes.forEach((sec) => observer.observe(sec));
 }
 
-// Scene 2: Official OS Artwork Switcher (INVAXIOM OS / Defense OS / 3U Chassis)
+// Scene 5: Category Creator Thesis — 4-Pillar Doctrine Sync + Audience Perspective Switcher
+const thesisTabs = [...document.querySelectorAll('[data-thesis-pillar]')];
+const thesisDetailEl = document.getElementById('thesis-doctrine-detail');
+
+thesisTabs.forEach((tab) => {
+  tab.addEventListener('click', () => {
+    const key = tab.dataset.thesisPillar;
+    const item = THESIS_PILLARS[key];
+    if (!item) return;
+    thesisTabs.forEach((t) => t.setAttribute('aria-pressed', String(t === tab)));
+    if (thesisDetailEl) thesisDetailEl.innerHTML = item.html;
+    if (world) world.highlightThesisPillar(item.index);
+  });
+});
+
+const audienceTabs = [...document.querySelectorAll('[data-audience]')];
+const audienceHeading = document.getElementById('audience-heading');
+const audienceText = document.getElementById('audience-text');
+const audienceCta = document.getElementById('audience-cta');
+
+audienceTabs.forEach((tab) => {
+  tab.addEventListener('click', () => {
+    const key = tab.dataset.audience;
+    const lens = AUDIENCE_LENSES[key];
+    if (!lens) return;
+    audienceTabs.forEach((t) => t.setAttribute('aria-pressed', String(t === tab)));
+    if (audienceHeading) audienceHeading.textContent = lens.heading;
+    if (audienceText) audienceText.textContent = lens.text;
+    if (audienceCta) {
+      audienceCta.textContent = lens.ctaLabel;
+      audienceCta.setAttribute('href', lens.ctaHref);
+    }
+  });
+});
+
+// Scene 2: Official OS Artwork Switcher (INVAXIOM OS / Defense OS / Digital Twin / 3U Chassis)
 const osTabs = [...document.querySelectorAll('[data-os-poster]')];
 const osArtworkFrame = document.getElementById('os-artwork-frame');
 const osPosterMap = {
@@ -968,6 +1114,13 @@ const osPosterMap = {
     lightboxSrc: '/site/assets/media/invaxiom-defense.webp',
     lightboxCaption: 'INVAXIOM Defense OS — Official Promotional Artwork (Gemini_Generated_Image_8979d58e6c2be95b.jpeg)',
     landscape: false
+  },
+  twin: {
+    el: document.getElementById('os-poster-twin'),
+    caption: 'Digital Twin · BRAD-CORE OS v5.3 C11 Isolation',
+    lightboxSrc: '/site/assets/media/invaxiom-digital-twin.webp',
+    lightboxCaption: 'BRAD-CORE OS v5.3 C11 Digital Twin (site/assets/digital-twin.webp)',
+    landscape: true
   },
   chassis: {
     el: document.getElementById('os-poster-chassis'),
